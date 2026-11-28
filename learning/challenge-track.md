@@ -33,7 +33,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 ## Pointer
 - Next NeetCode problem: Arrays and hashing #7 (Product of Array Except Self)
 - Last practical kind set: none yet (Spring Boot from now on)
-- Last React task kind: build (debounced search + race). Next Saturday: a fix-the-buggy-component task
+- Last React task kind: fix (buggy ticket dashboard). Next Saturday: a build task
 
 ## Set so far (one line each: date, type, problem)
 - 2026-11-17 neetcode: 217 Contains Duplicate (Arrays and hashing)
@@ -44,6 +44,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-11-24 neetcode: 49 Group Anagrams (Arrays and hashing, Java)
 - 2026-11-26 neetcode: 347 Top K Frequent Elements (Arrays and hashing, Java)
 - 2026-11-27 neetcode: 271 Encode and Decode Strings (Arrays and hashing, Java)
+- 2026-11-28 react: fix buggy ticket dashboard (effect deps/cleanup, stale closures, fetch race, mutation, index keys, derived state)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
