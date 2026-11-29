@@ -32,7 +32,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
 - Next NeetCode problem: Arrays and hashing #7 (Product of Array Except Self)
-- Last practical kind set: none yet (Spring Boot from now on)
+- Last practical kind set: build (money transfer REST API). Next Sunday: a debug task
 - Last React task kind: fix (buggy ticket dashboard). Next Saturday: a build task
 
 ## Set so far (one line each: date, type, problem)
@@ -45,6 +45,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-11-26 neetcode: 347 Top K Frequent Elements (Arrays and hashing, Java)
 - 2026-11-27 neetcode: 271 Encode and Decode Strings (Arrays and hashing, Java)
 - 2026-11-28 react: fix buggy ticket dashboard (effect deps/cleanup, stale closures, fetch race, mutation, index keys, derived state)
+- 2026-11-29 practical: Spring Boot money transfer API (validation, @RestControllerAdvice, @Transactional rollback, optimistic/pessimistic locking, tests)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
