@@ -15,6 +15,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - TreeMap vs LinkedHashMap vs PriorityQueue; LRU cache and top K? (J2) — 11-26
 - Drill: TreeSet with score-only comparator drops a tied player; why, fix, cost if score mutates? (J2) — 11-26 — awaiting grade
 - What is IoC/DI, why constructor injection, what if two beans match or depend on each other? (J6) — 11-27
+- Are Spring singletons thread-safe; what happens if you inject a prototype into one? (J6) — 11-30
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
