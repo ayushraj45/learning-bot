@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Arrays and hashing #7 (Product of Array Except Self)
+- Next NeetCode problem: Arrays and hashing #8 (Valid Sudoku)
 - Last practical kind set: build (money transfer REST API). Next Sunday: a debug task
 - Last React task kind: fix (buggy ticket dashboard). Next Saturday: a build task
 
@@ -46,6 +46,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-11-27 neetcode: 271 Encode and Decode Strings (Arrays and hashing, Java)
 - 2026-11-28 react: fix buggy ticket dashboard (effect deps/cleanup, stale closures, fetch race, mutation, index keys, derived state)
 - 2026-11-29 practical: Spring Boot money transfer API (validation, @RestControllerAdvice, @Transactional rollback, optimistic/pessimistic locking, tests)
+- 2026-11-30 neetcode: 238 Product of Array Except Self (Arrays and hashing, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.

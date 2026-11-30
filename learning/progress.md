@@ -3,7 +3,7 @@
 ## Pointers
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle done. Next: proxies/@Transactional (self-invocation, propagation), then JPA N+1.
-- react: R2 re-renders + keys, R3 useState + useEffect + fetch races done. Next: useRef, then useMemo/useCallback/React.memo.
+- react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef done. Next: useMemo/useCallback/React.memo.
 - ai: A1-A6 done for the sprint; A7 golden-set evals + graders done. Next: A7 observability (tracing, cost, latency), then A9.
 
 ## Module levels
@@ -33,6 +33,7 @@ Levels: new | seen | solid | mastered
 - J6: bean lifecycle: injection, @PostConstruct, BeanPostProcessor/proxy, @PreDestroy (not prototypes)
 - R2: re-render triggers, mutation/Object.is, render vs commit; keys and reconciliation
 - R3: render snapshot, updater form, stale closures; useEffect deps/cleanup/Strict Mode; fetch races (abort/ignore)
+- R3: useRef (persists without re-render; vs state and plain variables; no ref access during render)
 - B1 (parked): joins, GROUP BY/HAVING, CTEs, window functions, RANK family, running totals, LAG/LEAD, indexes, dedupe, gaps and islands
 - B2-B3 (parked): star schema/grain, SCD 1/2, normalisation, ETL/ELT + idempotency
 

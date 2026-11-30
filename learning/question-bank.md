@@ -26,6 +26,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: overlapping uploads with setFiles([...files, saved]) lose a file; why, fix, keeping pick order? (R3) — 11-25 — awaiting grade
 - Why does useEffect run twice or every render, and when does cleanup run? (R3) — 11-26
 - Why does a page show stale fetch results, and abort vs ignore flag? (R3) — 11-27
+- useRef vs useState vs a normal variable; why does a let timer id break? (R3) — 11-30
 - Drill: chat effect with [roomId, theme] reconnects on theme toggle; why, what if theme is removed, fix + cost? (R3) — 11-27 — awaiting grade
 
 ## AI
