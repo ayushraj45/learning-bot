@@ -54,6 +54,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - What is MCP, how does it differ from tool calling, what are the risks? (A6) — 11-26
 - What is an agent harness; how do you guarantee an agent never does something (hooks vs prompts)? (A6) — 11-27
 - How do you know a prompt or model change didn't make things worse (golden set, graders)? (A7) — 11-30
+- Your AI feature got slow, expensive and sometimes wrong; how do you debug it (tracing, cost, latency)? (A7) — 12-01
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05

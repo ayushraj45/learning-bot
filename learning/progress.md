@@ -4,11 +4,11 @@
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle done. Next: proxies/@Transactional (self-invocation, propagation), then JPA N+1.
 - react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef done. Next: useMemo/useCallback/React.memo.
-- ai: A1-A6 done for the sprint; A7 golden-set evals + graders done. Next: A7 observability (tracing, cost, latency), then A9.
+- ai: A1-A7 done for the sprint (A7: evals, observability). Next: A9 LLM system design.
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- AI seen: A1, A2, A3, A4, A5, A6, A7 (evals only), A8 (injection only)
+- AI seen: A1, A2, A3, A4, A5, A6, A7, A8 (injection only)
 - AI new: A9, A10
 - Java seen: J1, J2, J6 (IoC/DI, scopes, lifecycle)
 - Java new: J3, J4, J5, J7
@@ -24,6 +24,7 @@ Levels: new | seen | solid | mastered
 - A5: agent vs workflow, memory, single vs multi-agent (planning lesson trimmed for sprint)
 - A6: MCP; harness and hooks
 - A7: golden set, regression runs, code checks vs LLM judge, flipped/must-pass cases
+- A7: observability: traces/spans, tokens/cost, TTFT/p95, redaction + sampling
 - A8: prompt injection, direct/indirect, blast radius
 - J1: equals/hashCode + mutable keys; String immutability/pool/StringBuilder; immutable class, defensive copies, records
 - J2: HashMap internals; ConcurrentHashMap vs synchronizedMap + check-then-act; fail-fast iterators
