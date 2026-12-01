@@ -2,7 +2,7 @@
 
 ## Pointers
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle done. Next: proxies/@Transactional (self-invocation, propagation), then JPA N+1.
+- java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle, @Transactional self-invocation done. Next: propagation (REQUIRED vs REQUIRES_NEW) + rollback rules, then JPA N+1.
 - react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef done. Next: useMemo/useCallback/React.memo.
 - ai: A1-A7 done for the sprint (A7: evals, observability). Next: A9 LLM system design.
 
@@ -10,7 +10,7 @@
 Levels: new | seen | solid | mastered
 - AI seen: A1, A2, A3, A4, A5, A6, A7, A8 (injection only)
 - AI new: A9, A10
-- Java seen: J1, J2, J6 (IoC/DI, scopes, lifecycle)
+- Java seen: J1, J2, J6 (IoC/DI, scopes, lifecycle, proxies)
 - Java new: J3, J4, J5, J7
 - React seen: R2, R3
 - React new: R1, R4, R5, R6
@@ -32,6 +32,7 @@ Levels: new | seen | solid | mastered
 - J6: IoC/beans, scanning, constructor injection, @Primary/@Qualifier, circular dependencies
 - J6: bean scopes: singleton shared state/thread safety, prototype-in-singleton, ObjectProvider
 - J6: bean lifecycle: injection, @PostConstruct, BeanPostProcessor/proxy, @PreDestroy (not prototypes)
+- J6: proxies and @Transactional self-invocation; fixes (separate bean, TransactionTemplate)
 - R2: re-render triggers, mutation/Object.is, render vs commit; keys and reconciliation
 - R3: render snapshot, updater form, stale closures; useEffect deps/cleanup/Strict Mode; fetch races (abort/ignore)
 - R3: useRef (persists without re-render; vs state and plain variables; no ref access during render)

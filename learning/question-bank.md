@@ -18,6 +18,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Are Spring singletons thread-safe; what happens if you inject a prototype into one? (J6) — 11-30
 - Walk through the bean lifecycle; why might @Transactional not work from @PostConstruct? (J6) — 11-30
 - Drill: singleton service keeps userId in a field, users see others' data; why, synchronized vs prototype, better fix + cost? (J6) — 11-30 — awaiting grade
+- Why didn't my @Transactional method roll back (self-invocation, proxy)? (J6) — 12-01
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
