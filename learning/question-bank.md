@@ -30,6 +30,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why does a page show stale fetch results, and abort vs ignore flag? (R3) — 11-27
 - useRef vs useState vs a normal variable; why does a let timer id break? (R3) — 11-30
 - Drill: chat effect with [roomId, theme] reconnects on theme toggle; why, what if theme is removed, fix + cost? (R3) — 11-27 — awaiting grade
+- Why does a React.memo child still re-render, and when do useCallback/useMemo help? (R3) — 12-01
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
