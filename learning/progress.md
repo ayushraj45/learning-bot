@@ -47,7 +47,7 @@ Graded:
 - 11-17 ai: RAG wrong chunks — 3/5 ("3-D" embeddings, chunk size as a rule, reranking costs missing)
 Awaiting grade:
 - java: 11-18 mutable HashMap key; 11-24 ConcurrentHashMap counter race; 11-26 TreeSet score-only comparator; 11-30 singleton field leaks user data
-- react: 11-23 mutated todo state; 11-25 overlapping uploads; 11-27 chat reconnects on theme change
+- react: 11-23 mutated todo state; 11-25 overlapping uploads; 11-27 chat reconnects on theme change; 12-01 memo rows + stale useCallback
 - ai/data (older): 11-06 window vs GROUP BY; 11-09 refund agent injection; 11-12 LOWER(email) index; 11-16 grain/fan-out
 
 ## Pacing notes
