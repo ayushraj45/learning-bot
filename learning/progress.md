@@ -2,7 +2,7 @@
 
 ## Pointers
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle, @Transactional self-invocation done. propagation (REQUIRED vs REQUIRES_NEW) + rollback rules done. Next: JPA N+1.
+- java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle, @Transactional self-invocation done. propagation (REQUIRED vs REQUIRES_NEW) + rollback rules done. JPA N+1 done (12-02). Next: REST validation, @ControllerAdvice, DTOs.
 - react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef, React.memo/useCallback done. Next: useContext re-render cost, then useReducer.
 - ai: A1-A7 done for the sprint (A7: evals, observability). A9 support-bot pipeline done (12-02). Next: A9 doc-QA / coding assistant design, then rest of A8.
 
@@ -34,6 +34,7 @@ Levels: new | seen | solid | mastered
 - J6: bean lifecycle: injection, @PostConstruct, BeanPostProcessor/proxy, @PreDestroy (not prototypes)
 - J6: proxies and @Transactional self-invocation; fixes (separate bean, TransactionTemplate)
 - J6: propagation REQUIRED vs REQUIRES_NEW, rollback only on unchecked (rollbackFor), UnexpectedRollbackException (12-02)
+- J6: JPA N+1: lazy per-parent queries, fetch join/@EntityGraph/@BatchSize, pagination cost, EAGER not a fix (12-02)
 - R2: re-render triggers, mutation/Object.is, render vs commit; keys and reconciliation
 - R3: render snapshot, updater form, stale closures; useEffect deps/cleanup/Strict Mode; fetch races (abort/ignore)
 - R3: useRef (persists without re-render; vs state and plain variables; no ref access during render)

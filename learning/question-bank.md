@@ -20,6 +20,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: singleton service keeps userId in a field, users see others' data; why, synchronized vs prototype, better fix + cost? (J6) — 11-30 — awaiting grade
 - Why didn't my @Transactional method roll back (self-invocation, proxy)? (J6) — 12-01
 - Outer catches inner exception but whole transaction rolls back; does a checked exception roll back? (REQUIRED/REQUIRES_NEW) (J6) — 12-02
+- List endpoint slows as data grows; what is N+1 and how do you fix it (fetch join vs EntityGraph vs BatchSize)? (J6) — 12-02
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
