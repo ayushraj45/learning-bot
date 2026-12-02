@@ -4,12 +4,12 @@
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle, @Transactional self-invocation done. propagation (REQUIRED vs REQUIRES_NEW) + rollback rules done. Next: JPA N+1.
 - react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef, React.memo/useCallback done. Next: useContext re-render cost, then useReducer.
-- ai: A1-A7 done for the sprint (A7: evals, observability). Next: A9 LLM system design.
+- ai: A1-A7 done for the sprint (A7: evals, observability). A9 support-bot pipeline done (12-02). Next: A9 doc-QA / coding assistant design, then rest of A8.
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- AI seen: A1, A2, A3, A4, A5, A6, A7, A8 (injection only)
-- AI new: A9, A10
+- AI seen: A1, A2, A3, A4, A5, A6, A7, A8 (injection only), A9 (support bot)
+- AI new: A10
 - Java seen: J1, J2, J6 (IoC/DI, scopes, lifecycle, proxies)
 - Java new: J3, J4, J5, J7
 - React seen: R2, R3
@@ -38,6 +38,7 @@ Levels: new | seen | solid | mastered
 - R3: render snapshot, updater form, stale closures; useEffect deps/cleanup/Strict Mode; fetch races (abort/ignore)
 - R3: useRef (persists without re-render; vs state and plain variables; no ref access during render)
 - R3: React.memo shallow prop compare, useCallback/useMemo for stable references, when not to memoise
+- A9: support bot pipeline: input checks, router, RAG+tools, grounded generation, output validation, human fallback, trade-offs
 - B1 (parked): joins, GROUP BY/HAVING, CTEs, window functions, RANK family, running totals, LAG/LEAD, indexes, dedupe, gaps and islands
 - B2-B3 (parked): star schema/grain, SCD 1/2, normalisation, ETL/ELT + idempotency
 

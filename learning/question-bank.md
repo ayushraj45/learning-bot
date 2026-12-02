@@ -79,3 +79,4 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - SCD Type 1 vs 2 (B2) — 11-17
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
+- (ai, 12-02) Design a customer support bot for 100k users: pipeline around the LLM, trade-offs
