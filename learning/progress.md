@@ -3,7 +3,7 @@
 ## Pointers
 - 2026-11-18 FOCUS CHANGE: interview ~2 weeks from then (about 12-02). AVP backend/frontend: core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J1, J2 basics, J6 IoC/DI, bean scopes, lifecycle, @Transactional self-invocation done. propagation (REQUIRED vs REQUIRES_NEW) + rollback rules done. JPA N+1 done (12-02). Next: REST validation, @ControllerAdvice, DTOs.
-- react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef, React.memo/useCallback done. Next: useContext re-render cost, then useReducer.
+- react: R2 re-renders + keys, R3 useState + useEffect + fetch races, useRef, React.memo/useCallback done; dependency array revisited (12-02). Next: useContext re-render cost, then useReducer.
 - ai: A1-A7 done for the sprint (A7: evals, observability). A9 support-bot pipeline done (12-02). Next: A9 doc-QA / coding assistant design, then rest of A8.
 
 ## Module levels
@@ -39,6 +39,7 @@ Levels: new | seen | solid | mastered
 - R3: render snapshot, updater form, stale closures; useEffect deps/cleanup/Strict Mode; fetch races (abort/ignore)
 - R3: useRef (persists without re-render; vs state and plain variables; no ref access during render)
 - R3: React.memo shallow prop compare, useCallback/useMemo for stable references, when not to memoise
+- R3: revisit: choosing effect dependencies (list what it reads; restructure, don't omit) (12-02)
 - A9: support bot pipeline: input checks, router, RAG+tools, grounded generation, output validation, human fallback, trade-offs
 - B1 (parked): joins, GROUP BY/HAVING, CTEs, window functions, RANK family, running totals, LAG/LEAD, indexes, dedupe, gaps and islands
 - B2-B3 (parked): star schema/grain, SCD 1/2, normalisation, ETL/ELT + idempotency
@@ -54,6 +55,7 @@ Awaiting grade:
 - ai/data (older): 11-06 window vs GROUP BY; 11-09 refund agent injection; 11-12 LOWER(email) index; 11-16 grain/fan-out
 
 ## Pacing notes
+- 12-02: he asked for an easier explanation of the dependency array (Lesson 54), so React slot revisited it before useContext.
 - W45 and 11-12: graded drills 3/5 with a trade-off gap, so nothing solid. 👍 on indexes → go deeper (composite indexes).
 - 11-26: J6 pulled ahead of J3-J5 and the rest of J1; interview close and no Spring covered yet.
 - 11-27 weekly: no module skipped or marked solid (no drill at 4/5+; no questions, grades or reactions logged for Java/React).
