@@ -21,6 +21,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why didn't my @Transactional method roll back (self-invocation, proxy)? (J6) — 12-01
 - Outer catches inner exception but whole transaction rolls back; does a checked exception roll back? (REQUIRED/REQUIRES_NEW) (J6) — 12-02
 - List endpoint slows as data grows; what is N+1 and how do you fix it (fetch join vs EntityGraph vs BatchSize)? (J6) — 12-02
+- How do you handle validation and errors in a REST API, and why DTOs instead of entities? (J6) — 12-03
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
