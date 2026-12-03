@@ -62,6 +62,8 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How do you know a prompt or model change didn't make things worse (golden set, graders)? (A7) — 11-30
 - Your AI feature got slow, expensive and sometimes wrong; how do you debug it (tracing, cost, latency)? (A7) — 12-01
 
+- Design a document Q&A bot: how do you stop it leaking restricted content (ACL filtering, stale permissions)? (A9) — 12-03
+
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05
 - WHERE vs HAVING, including filtering customers by order count and spend (B1) — 11-05
