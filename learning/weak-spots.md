@@ -2,7 +2,7 @@
 
 Concepts to revisit. Format: `- <concept> (track) — <date added> — <why>`
 
-- useEffect dependency array: what goes in it and why (react) — 2026-12-02 — asked for it again in easier words with an example; re-taught 12-02, check in a drill
+- useEffect dependency array: what goes in it and why (react) — 2026-12-02 — asked for it again in easier words with an example; re-taught 12-02; drill sent 12-03, awaiting grade
 - root cause + trade-offs in "how would you fix X" answers (all tracks) — 2026-11-06 — three drills at 3/5: fixes listed without why it happened or what they cost; push this in drills
 - context window budget: reply tokens count toward the limit (ai) — 2026-11-06 — missed in context-overflow drill
 - parameters vs tokens vs context window (ai) — 2026-11-05 — asked what "a billion parameters" means; revisit briefly with a different analogy

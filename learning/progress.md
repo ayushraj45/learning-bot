@@ -53,10 +53,11 @@ Graded:
 - 11-17 ai: RAG wrong chunks — 3/5 ("3-D" embeddings, chunk size as a rule, reranking costs missing)
 Awaiting grade:
 - java: 11-18 mutable HashMap key; 11-24 ConcurrentHashMap counter race; 11-26 TreeSet score-only comparator; 11-30 singleton field leaks user data
-- react: 11-23 mutated todo state; 11-25 overlapping uploads; 11-27 chat reconnects on theme change; 12-01 memo rows + stale useCallback
+- react: 11-23 mutated todo state; 11-25 overlapping uploads; 11-27 chat reconnects on theme change; 12-01 memo rows + stale useCallback; 12-03 object dependency fetch loop
 - ai/data (older): 11-06 window vs GROUP BY; 11-09 refund agent injection; 11-12 LOWER(email) index; 11-16 grain/fan-out
 
 ## Pacing notes
+- 12-03 drill: React picked (even though Java was drilled less recently) to check the dependency-array weak spot.
 - 12-02: he asked for an easier explanation of the dependency array (Lesson 54), so React slot revisited it before useContext.
 - W45 and 11-12: graded drills 3/5 with a trade-off gap, so nothing solid. 👍 on indexes → go deeper (composite indexes).
 - 11-26: J6 pulled ahead of J3-J5 and the rest of J1; interview close and no Spring covered yet.
