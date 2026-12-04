@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Two pointers #1 (Valid Palindrome)
+- Next NeetCode problem: Two pointers #2 (Two Sum II - Input Array Is Sorted)
 - Last practical kind set: build (money transfer REST API). Next Sunday: a debug task
 - Last React task kind: fix (buggy ticket dashboard). Next Saturday: a build task
 
@@ -49,6 +49,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-11-30 neetcode: 238 Product of Array Except Self (Arrays and hashing, Java)
 - 2026-12-01 neetcode: 36 Valid Sudoku (Arrays and hashing, Java)
 - 2026-12-02 neetcode: 128 Longest Consecutive Sequence (Arrays and hashing, Java)
+- 2026-12-04 neetcode: 125 Valid Palindrome (Two pointers, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
