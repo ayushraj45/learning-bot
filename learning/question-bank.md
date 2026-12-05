@@ -47,10 +47,8 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Few-shot vs a better instruction? (A1) — 11-06
 - How would you improve an LLM that gets multi-step problems wrong (chain-of-thought)? (A1) — 11-06
 - System vs user prompt; can you rely on the system prompt for security? (A1) — 11-09
-- How do you protect an agent from direct and indirect prompt injection? (A8) — 11-09
-- Drill: refund agent obeys instructions in a customer email; cause, fixes with costs? (A8) — 11-09 — awaiting grade
-- How do you reduce hallucinations in production? (A1) — 11-11
-- Drill: support bot invented a 90-day refund policy; why, fixes with costs? (A1) — 11-11 — 3/5
+- How do you protect an agent from direct and indirect prompt injection? / Drill: refund agent obeys instructions in a customer email; cause, fixes with costs? (A8) — 11-09 — drill awaiting grade
+- How do you reduce hallucinations in production? / Drill: support bot invented a 90-day refund policy; why, fixes with costs? (A1) — 11-11 — drill 3/5
 - How do you get reliable JSON from an LLM? (A2) — 11-12
 - How does tool calling work, and what can go wrong in the loop? (A2) — 11-12
 - What is an embedding and how does semantic search work? (A3) — 11-16
@@ -65,7 +63,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - What is an agent harness; how do you guarantee an agent never does something (hooks vs prompts)? (A6) — 11-27
 - How do you know a prompt or model change didn't make things worse (golden set, graders)? (A7) — 11-30
 - Your AI feature got slow, expensive and sometimes wrong; how do you debug it (tracing, cost, latency)? (A7) — 12-01
-
+- Design a customer support bot for 100k users: pipeline around the LLM, trade-offs? (A9) — 12-02
 - Design a document Q&A bot: how do you stop it leaking restricted content (ACL filtering, stale permissions)? (A9) — 12-03
 
 ## Data (parked)
@@ -87,4 +85,3 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - SCD Type 1 vs 2 (B2) — 11-17
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
-- (ai, 12-02) Design a customer support bot for 100k users: pipeline around the LLM, trade-offs
