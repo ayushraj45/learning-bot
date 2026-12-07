@@ -4,7 +4,7 @@
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: next J4 happens-before/deadlock/locks briefly, then ExecutorService/CompletableFuture.
 - react: next useReducer, then custom hooks and rules of hooks.
-- ai: next A9 coding assistant design, then rest of A8.
+- ai: next rest of A8 (caching, routing, fine-tuning vs RAG), then A10.
 
 ## Module levels
 Levels: new | seen | solid | mastered
@@ -28,7 +28,7 @@ Levels: new | seen | solid | mastered
 - A5-A6: agents vs workflows, memory, multi-agent, MCP, harness/hooks — seen
 - A7: golden set evals, observability/tracing — seen
 - A8: prompt injection — seen
-- A9: support bot pipeline, doc-QA permission-aware retrieval — seen
+- A9: support bot pipeline, doc-QA permission-aware retrieval, coding assistant (search tools, test loop, sandbox) — seen (12-07)
 - B1-B3 (parked): SQL joins to window functions, indexes, dedupe, star schema, SCDs, ETL/ELT — seen
 
 ## Drills
