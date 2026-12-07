@@ -43,6 +43,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How do you decide what goes in a useEffect dependency array, and can you leave something out? (R3) — 12-02
 - Drill: effect depends on an object built during render and fetches forever; why, what does switching to [] break, proper fix + cost? (R3) — 12-03 — awaiting grade
 - App got slow after putting state in Context; why do consumers re-render and how do you fix it? (R3) — 12-04
+- Drill: setInterval(() => setCount(count + 1)) in a [] effect sticks at 1; why, 2 fixes with costs? (R3) — 12-07 — awaiting grade
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
