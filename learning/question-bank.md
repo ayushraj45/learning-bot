@@ -18,6 +18,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Are Spring singletons thread-safe; what happens if you inject a prototype into one? (J6) — 11-30
 - Walk through the bean lifecycle; why might @Transactional not work from @PostConstruct? (J6) — 11-30
 - volatile vs synchronized; is volatile count++ thread-safe? (J4) — 12-07
+- Write or spot a deadlock; how do you prevent (lock ordering, tryLock) and detect (thread dump) it? (J4) — 12-07
 - Drill: singleton service keeps userId in a field, users see others' data; why, synchronized vs prototype, better fix + cost? (J6) — 11-30 — awaiting grade
 - Why didn't my @Transactional method roll back (self-invocation, proxy)? (J6) — 12-01
 - Outer catches inner exception but whole transaction rolls back; does a checked exception roll back? (REQUIRED/REQUIRES_NEW) (J6) — 12-02
