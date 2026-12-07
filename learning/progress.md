@@ -2,13 +2,13 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: next J4 synchronized/volatile, then ExecutorService/CompletableFuture.
+- java: next J4 happens-before/deadlock/locks briefly, then ExecutorService/CompletableFuture.
 - react: next useReducer, then custom hooks and rules of hooks.
 - ai: next A9 coding assistant design, then rest of A8.
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). New: J3, J4, J5, J7
+- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized). New: J3, J5, J7
 - React seen: R2, R3 (up to useContext). New: R1, R4, R5, R6
 - AI seen: A1-A7, A8 (injection only), A9 (support bot, doc-QA). New: A10
 - Data (parked): B1-B3 seen, B4-B9 new
@@ -19,6 +19,7 @@ Levels: new | seen | solid | mastered
 - J6: IoC/DI, bean scopes, lifecycle — seen
 - J6: @Transactional proxies/self-invocation, REQUIRED vs REQUIRES_NEW, rollback rules — seen
 - J6: JPA N+1; REST validation/@ControllerAdvice/DTOs; Boot auto-configuration — seen
+- J4: volatile (visibility) vs synchronized (exclusion), count++ race, atomics — seen (12-07)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen
