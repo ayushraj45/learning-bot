@@ -3,7 +3,7 @@
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: next ReentrantLock vs synchronized briefly, then ExecutorService/CompletableFuture.
-- react: next useReducer, then custom hooks and rules of hooks.
+- react: useReducer done (12-07); next custom hooks and rules of hooks.
 - ai: next rest of A8 (caching, routing, fine-tuning vs RAG), then A10.
 
 ## Module levels
@@ -24,6 +24,7 @@ Levels: new | seen | solid | mastered
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen
+- R3: useReducer vs useState, pure reducer, stable dispatch — seen (12-07)
 - A1: tokens/context, sampling, prompting patterns, system prompts, hallucination — seen
 - A2-A4: structured output, tool calling, embeddings, vector DB/hybrid, RAG chunking/reranking/eval — seen
 - A5-A6: agents vs workflows, memory, multi-agent, MCP, harness/hooks — seen

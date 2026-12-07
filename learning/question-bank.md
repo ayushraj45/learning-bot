@@ -38,6 +38,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - useRef vs useState vs a normal variable; why does a let timer id break? (R3) — 11-30
 - Drill: chat effect with [roomId, theme] reconnects on theme toggle; why, what if theme is removed, fix + cost? (R3) — 11-27 — awaiting grade
 - Why does a React.memo child still re-render, and when do useCallback/useMemo help? (R3) — 12-01
+- When would you pick useReducer over useState? (R3) — 12-07
 - Drill: memoised rows with useCallback([]) lose selections and inline style re-renders all; why, fix, trade-offs? (R3) — 12-01 — awaiting grade
 - How do you decide what goes in a useEffect dependency array, and can you leave something out? (R3) — 12-02
 - Drill: effect depends on an object built during render and fetches forever; why, what does switching to [] break, proper fix + cost? (R3) — 12-03 — awaiting grade
