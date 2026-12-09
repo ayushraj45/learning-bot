@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Two pointers #3 (3Sum)
+- Next NeetCode problem: Two pointers #4 (Container With Most Water)
 - Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task
 - Last React task kind: build (infinite-scroll transaction feed). Next Saturday: a fix task
 
@@ -53,6 +53,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-05 react: build infinite-scroll transaction feed (useReducer custom hook, IntersectionObserver, abort, retry, category reset)
 - 2026-12-06 practical: debug Spring order service (N+1, @Transactional self-invocation with REQUIRES_NEW, validation + @RestControllerAdvice, request-scoped bean proxy)
 - 2026-12-07 neetcode: 167 Two Sum II (Two pointers, Java)
+- 2026-12-09 neetcode: 15 3Sum (Two pointers, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
