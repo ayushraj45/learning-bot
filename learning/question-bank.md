@@ -27,6 +27,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How do you handle validation and errors in a REST API, and why DTOs instead of entities? (J6) — 12-03
 - How does Spring Boot auto-configuration work; how do you override it or debug a missing bean? (J6) — 12-04
 - Drill: collection fetch join + Pageable returns 20 orders but SQL has no LIMIT and OOMs; why, fix, cost? (J6) — 12-05 — awaiting grade
+- Drill: @Transactional method throws checked IOException after markPaid, order stays PAID; why, fixes with costs, runtime exception case? (J6) — 12-09 — awaiting grade
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
