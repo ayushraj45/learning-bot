@@ -2,13 +2,13 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: next ExecutorService/pool sizing, then CompletableFuture, then J3 streams.
+- java: ExecutorService/pool sizing done (12-10); next CompletableFuture, then J3 streams.
 - react: custom hooks/rules of hooks done (12-09); next Context vs Redux/Zustand, TanStack Query.
 - ai: prompt caching done (12-10); next rest of A8 (model routing, fine-tuning vs RAG), then A10.
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized). New: J3, J5, J7
+- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools). New: J3, J5, J7
 - React seen: R2, R3 (up to useContext). New: R1, R4, R5, R6
 - AI seen: A1-A7, A8 (injection, prompt caching), A9 (support bot, doc-QA). New: A10
 - Data (parked): B1-B3 seen, B4-B9 new
@@ -22,6 +22,7 @@ Levels: new | seen | solid | mastered
 - J4: volatile (visibility) vs synchronized (exclusion), count++ race, atomics — seen (12-07)
 - J4: deadlock, lock ordering, tryLock, jstack — seen (12-07)
 - J4: ReentrantLock vs synchronized (tryLock, interruptible, fair, Conditions, unlock in finally) — seen (12-09)
+- J4: ExecutorService, bounded queue, rejection policy, CPU vs I/O pool sizing — seen (12-10)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen
