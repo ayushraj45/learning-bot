@@ -78,6 +78,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Design a document Q&A bot: how do you stop it leaking restricted content (ACL filtering, stale permissions)? (A9) — 12-03
 - Design a coding assistant: how does it find code in a big repo and edit safely (search tools, test loop, sandbox)? (A9) — 12-07
 - How would you cut LLM cost and latency (prompt caching, why did the cache miss)? (A8) — 12-10
+- Would you fine-tune or use RAG for a bot over internal docs, and what does each cost? (A8) — 12-11
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05

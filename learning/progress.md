@@ -4,13 +4,13 @@
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: CompletableFuture done (12-11); next J3 streams (lambdas, map/filter, groupingBy, laziness).
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); next TanStack Query (server state).
-- ai: prompt caching done (12-10); next rest of A8 (model routing, fine-tuning vs RAG), then A10.
+- ai: fine-tuning vs RAG done (12-11); next rest of A8 (model routing), then A10.
 
 ## Module levels
 Levels: new | seen | solid | mastered
 - Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). New: J3, J5, J7
 - React seen: R2, R3 (up to useContext). R4 (Context vs stores). New: R1, R5, R6
-- AI seen: A1-A7, A8 (injection, prompt caching), A9 (support bot, doc-QA). New: A10
+- AI seen: A1-A7, A8 (injection, prompt caching, fine-tuning vs RAG), A9 (support bot, doc-QA). New: A10
 - Data (parked): B1-B3 seen, B4-B9 new
 
 ## Covered
@@ -36,6 +36,7 @@ Levels: new | seen | solid | mastered
 - A7: golden set evals, observability/tracing — seen
 - A8: prompt injection — seen
 - A8: prompt caching (stable prefix first, expiry/write cost) — seen (12-10)
+- A8: fine-tuning vs RAG (knowledge vs behaviour, costs of each) — seen (12-11)
 - A9: support bot pipeline, doc-QA permission-aware retrieval, coding assistant (search tools, test loop, sandbox) — seen (12-07)
 - B1-B3 (parked): SQL joins to window functions, indexes, dedupe, star schema, SCDs, ETL/ELT — seen
 
