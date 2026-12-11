@@ -21,6 +21,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Write or spot a deadlock; how do you prevent (lock ordering, tryLock) and detect (thread dump) it? (J4) — 12-07
 - When would you pick ReentrantLock over synchronized? (J4) — 12-09
 - Why is newFixedThreadPool risky, and how do you size a thread pool? (J4) — 12-10
+- Endpoint calls slow services sequentially; how do you parallelise with CompletableFuture, and why not the common pool? (J4) — 12-11
 - Drill: singleton service keeps userId in a field, users see others' data; why, synchronized vs prototype, better fix + cost? (J6) — 11-30 — awaiting grade
 - Why didn't my @Transactional method roll back (self-invocation, proxy)? (J6) — 12-01
 - Outer catches inner exception but whole transaction rolls back; does a checked exception roll back? (REQUIRED/REQUIRES_NEW) (J6) — 12-02
