@@ -30,6 +30,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How does Spring Boot auto-configuration work; how do you override it or debug a missing bean? (J6) — 12-04
 - Drill: collection fetch join + Pageable returns 20 orders but SQL has no LIMIT and OOMs; why, fix, cost? (J6) — 12-05 — awaiting grade
 - Drill: @Transactional method throws checked IOException after markPaid, order stays PAID; why, fixes with costs, runtime exception case? (J6) — 12-09 — awaiting grade
+- What does a stream with map but no terminal operation print, and why (laziness, intermediate vs terminal)? (J3) — 12-11
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
