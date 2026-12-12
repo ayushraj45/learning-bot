@@ -32,6 +32,8 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: @Transactional method throws checked IOException after markPaid, order stays PAID; why, fixes with costs, runtime exception case? (J6) — 12-09 — awaiting grade
 - What does a stream with map but no terminal operation print, and why (laziness, intermediate vs terminal)? (J3) — 12-11
 
+- Drill: fixed pool of 4, tasks submit subtasks to the same pool and call get(); freezes under load with idle CPU; why, 2 fixes with costs, why a bigger pool isn't a fix? (J4) — 12-12 — awaiting grade
+
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
 - Why not use array index as key (inputs show wrong values after delete)? (R2) — 11-23
