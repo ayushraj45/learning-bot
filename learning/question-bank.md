@@ -55,6 +55,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: setInterval(() => setCount(count + 1)) in a [] effect sticks at 1; why, 2 fixes with costs? (R3) — 12-07 — awaiting grade
 - Drill: Header and ProductPage both call useCart() (useState inside), badge stays 0; why, fix, cost when cart changes often? (R3) — 12-11 — awaiting grade
 - Why not just use Context instead of Redux/Zustand (selectors, re-renders)? (R4) — 12-11
+- Drill: EditForm does useState(user.name), switching user keeps the old name; why, 2 fixes with costs? (R3) — 12-14 — awaiting grade
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
