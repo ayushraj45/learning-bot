@@ -2,13 +2,13 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J3 collect/groupingBy done (12-14); next J3 flatMap, parallel streams.
+- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); next J7 isolation levels.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); next TanStack Query (server state).
 - ai: model routing done (12-14), A8 covered; next A10.
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). J3 (stream laziness, groupingBy). New: J5, J7
+- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). J3 (stream laziness, groupingBy, parallel streams). New: J5, J7
 - React seen: R2, R3 (up to useContext). R4 (Context vs stores). New: R1, R5, R6
 - AI seen: A1-A7, A8 (injection, prompt caching, fine-tuning vs RAG, routing), A9 (support bot, doc-QA). New: A10
 - Data (parked): B1-B3 seen, B4-B9 new
@@ -26,6 +26,7 @@ Levels: new | seen | solid | mastered
 - J4: CompletableFuture (thenCombine/thenCompose, common pool trap, timeouts, errors) — seen (12-11)
 - J3: streams: lambdas/method refs, intermediate vs terminal, laziness, no reuse — seen (12-11)
 - J3: collect, groupingBy + downstream collectors, toMap duplicate keys — seen (12-14)
+- J3: parallel streams (common pool, shared state, when worth it) — seen (12-14)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen

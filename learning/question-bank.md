@@ -32,6 +32,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: @Transactional method throws checked IOException after markPaid, order stays PAID; why, fixes with costs, runtime exception case? (J6) — 12-09 — awaiting grade
 - What does a stream with map but no terminal operation print, and why (laziness, intermediate vs terminal)? (J3) — 12-11
 - Total order amount per customer with streams (groupingBy downstream vs toMap duplicate keys)? (J3) — 12-14
+- Would you use parallel streams in a web service; what goes wrong (common pool, shared mutable state)? (J3) — 12-14
 
 - Drill: fixed pool of 4, tasks submit subtasks to the same pool and call get(); freezes under load with idle CPU; why, 2 fixes with costs, why a bigger pool isn't a fix? (J4) — 12-12 — awaiting grade
 
