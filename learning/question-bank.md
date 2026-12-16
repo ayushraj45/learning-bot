@@ -38,6 +38,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Two concurrent withdrawals overdraw despite @Transactional; why (isolation levels, lost update), how to fix? (J7) — 12-16
 
 - Drill: open-in-view=false, returning an entity with lazy items throws LazyInitializationException; why, 2 fixes with costs, why not turn it back on? (J6) — 12-16 — awaiting grade
+- How do you stop concurrent updates overwriting each other (@Version vs SELECT FOR UPDATE, where to retry)? (J7) — 12-16
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
