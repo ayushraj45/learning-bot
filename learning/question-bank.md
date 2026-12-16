@@ -87,6 +87,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How would you cut LLM cost and latency (prompt caching, why did the cache miss)? (A8) — 12-10
 - Would you fine-tune or use RAG for a bot over internal docs, and what does each cost? (A8) — 12-11
 - Your LLM bill is too high; how do you cut it without hurting quality (model routing, cascade)? (A8) — 12-14
+- Chatbot fails or truncates on long conversations; why, and how do you budget the context window? (A1) — 12-16
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05
