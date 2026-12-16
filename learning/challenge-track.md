@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Two pointers #5 (Trapping Rain Water)
+- Next NeetCode problem: Sliding window #1 (Best Time to Buy and Sell Stock)
 - Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task
 - Last React task kind: fix (notifications panel). Next Saturday: a build task
 
@@ -56,6 +56,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-09 neetcode: 15 3Sum (Two pointers, Java)
 - 2026-12-11 neetcode: 11 Container With Most Water (Two pointers, Java)
 - 2026-12-12 react: fix buggy notifications panel (derived state, interval cleanup, fetch race, state mutation, index keys, missing deps)
+- 2026-12-16 neetcode: 42 Trapping Rain Water (Two pointers, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.

@@ -3,13 +3,13 @@
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); next J7 optimistic vs pessimistic locking.
-- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); next TanStack Query (server state).
+- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); next R4 forms, error boundaries, lazy loading.
 - ai: context budget weak spot revisited (12-16); A8 covered; next A10.
 
 ## Module levels
 Levels: new | seen | solid | mastered
 - Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). J3 (stream laziness, groupingBy, parallel streams). J7 (isolation levels). New: J5
-- React seen: R2, R3 (up to useContext). R4 (Context vs stores). New: R1, R5, R6
+- React seen: R2, R3 (up to useContext). R4 (Context vs stores, TanStack Query). New: R1, R5, R6
 - AI seen: A1-A7, A8 (injection, prompt caching, fine-tuning vs RAG, routing), A9 (support bot, doc-QA). New: A10
 - Data (parked): B1-B3 seen, B4-B9 new
 
@@ -34,6 +34,7 @@ Levels: new | seen | solid | mastered
 - R3: useReducer vs useState, pure reducer, stable dispatch — seen (12-07)
 - R3: custom hooks (share logic not state), rules of hooks (call order) — seen (12-09)
 - R4: Context vs Zustand/Redux Toolkit (selectors, when each) — seen (12-11)
+- R4: TanStack Query (query keys, staleTime, dedupe, invalidation) — seen (12-16)
 - A1: tokens/context, sampling, prompting patterns, system prompts, hallucination — seen
 - A2-A4: structured output, tool calling, embeddings, vector DB/hybrid, RAG chunking/reranking/eval — seen
 - A5-A6: agents vs workflows, memory, multi-agent, MCP, harness/hooks — seen
