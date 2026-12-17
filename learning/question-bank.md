@@ -37,6 +37,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: fixed pool of 4, tasks submit subtasks to the same pool and call get(); freezes under load with idle CPU; why, 2 fixes with costs, why a bigger pool isn't a fix? (J4) — 12-12 — awaiting grade
 - Two concurrent withdrawals overdraw despite @Transactional; why (isolation levels, lost update), how to fix? (J7) — 12-16
 
+- Taught: what errors do error boundaries not catch, where to place them? (R4) — 12-17
 - Drill: open-in-view=false, returning an entity with lazy items throws LazyInitializationException; why, 2 fixes with costs, why not turn it back on? (J6) — 12-16 — awaiting grade
 - How do you stop concurrent updates overwriting each other (@Version vs SELECT FOR UPDATE, where to retry)? (J7) — 12-16
 
