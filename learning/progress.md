@@ -2,7 +2,7 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); next J7 composite indexes.
+- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); next REST idempotency.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); next R4 forms, error boundaries, lazy loading.
 - ai: context budget weak spot revisited (12-16); A8 covered; next A10.
 
@@ -29,6 +29,7 @@ Levels: new | seen | solid | mastered
 - J3: parallel streams (common pool, shared state, when worth it) — seen (12-14)
 - J7: isolation levels, lost update under @Transactional — seen (12-16)
 - J7: optimistic (@Version, retry or 409) vs pessimistic (FOR UPDATE) locking — seen (12-16)
+- J7: composite indexes (leftmost prefix, equality before range/sort, write cost) — seen (12-17)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen

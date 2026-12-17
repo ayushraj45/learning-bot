@@ -103,6 +103,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Running totals with duplicate dates: RANGE vs ROWS (B1) — 11-09
 - LAG/LEAD: gaps between orders, first-row value, month-over-month growth (B1) — 11-09
 - How do you investigate a slow query (indexes, EXPLAIN)? (B1) — 11-11
+- Composite index (a,b): does column order matter; equality before range? (J7) — 12-17
 - Drill: LOWER(email) filter slow on indexed 50M rows; why, 2 fixes with costs? (B1) — 11-12 — awaiting grade
 - Dedupe keeping the latest row per key (tied timestamps); why not DISTINCT? (B1) — 11-12
 - Longest login streak (gaps and islands) (B1) — 11-16
