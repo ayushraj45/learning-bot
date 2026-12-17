@@ -78,6 +78,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - RAG retrieves wrong chunks; how do you debug and improve it (chunking, reranking, rewriting, filters)? (A4) — 11-17
 - Drill: HR RAG answers paternity question from maternity/partial chunk; root cause, fixes with costs? (A4) — 11-17 — 3/5
 - How do you evaluate a RAG system? (A4) — 11-18
+- How would you stream an LLM answer to a React UI? (A9) — 12-17
 - Agent vs workflow: when would you pick each? (A5) — 11-23
 - How would you give an agent memory or handle a very long task? (A5) — 11-24
 - When would you use multiple agents, and what does it cost? (A5) — 11-25

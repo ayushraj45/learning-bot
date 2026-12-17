@@ -4,7 +4,7 @@
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); next REST idempotency.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); next R4 forms, error boundaries, lazy loading.
-- ai: context budget weak spot revisited (12-16); A8 covered; next A10.
+- ai: streaming LLM to React via SSE done (12-17); next A10 Python asyncio/generators (only where it differs from JS).
 
 ## Module levels
 Levels: new | seen | solid | mastered
@@ -47,6 +47,7 @@ Levels: new | seen | solid | mastered
 - A8: fine-tuning vs RAG (knowledge vs behaviour, costs of each) — seen (12-11)
 - A9: support bot pipeline, doc-QA permission-aware retrieval, coding assistant (search tools, test loop, sandbox) — seen (12-07)
 - A1: context budget revisit (reply tokens share the window, stop reason, trimming costs) — seen (12-16)
+- A9: streaming LLM answers via SSE to React (fetch reader, AbortController cancel, batch renders) — seen (12-17)
 - B1-B3 (parked): SQL joins to window functions, indexes, dedupe, star schema, SCDs, ETL/ELT — seen
 
 ## Drills
