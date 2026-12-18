@@ -35,6 +35,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Would you use parallel streams in a web service; what goes wrong (common pool, shared mutable state)? (J3) — 12-14
 
 - Drill: fixed pool of 4, tasks submit subtasks to the same pool and call get(); freezes under load with idle CPU; why, 2 fixes with costs, why a bigger pool isn't a fix? (J4) — 12-12 — awaiting grade
+- Drill: toMap crashes on duplicate customer ids in prod; parallelStream + HashMap "fix" gives wrong totals; why, 2 correct ways with costs? (J3) — 12-18 — awaiting grade
 - Two concurrent withdrawals overdraw despite @Transactional; why (isolation levels, lost update), how to fix? (J7) — 12-16
 
 - Taught: what errors do error boundaries not catch, where to place them? (R4) — 12-17
