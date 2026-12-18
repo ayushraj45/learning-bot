@@ -70,4 +70,5 @@ Awaiting grade:
 - 12-05 weekly: no module skipped or marked solid; no grades or reactions in the 11-30 to 12-05 logs, only the one dependency-array question.
 - 12-05 weekly: sprint order unchanged; curriculum.md now lists only the remaining items.
 - 12-12 weekly: 👍 on ReentrantLock (12-09): locks can go deeper (ReadWriteLock/StampedLock) only if time allows; J4 stays `seen` since no drill grade. No questions or grades this week (W50); sprint order unchanged. Drills are piling up ungraded, so keep them short.
+- 12-18 weekly (W51): no questions, grades or reactions logged; nothing marked solid, sprint order unchanged. Still missing J1 exceptions/generics and J5 JVM: do them after pooling/pagination since they are core-Java interview staples. Drills stay short.
 - 12-05 weekly: Java drills lean to J6 (only the singleton drill so far covers Spring): transactions, N+1, REST, auto-config.

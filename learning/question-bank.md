@@ -41,6 +41,8 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Taught: what errors do error boundaries not catch, where to place them? (R4) — 12-17
 - Drill: open-in-view=false, returning an entity with lazy items throws LazyInitializationException; why, 2 fixes with costs, why not turn it back on? (J6) — 12-16 — awaiting grade
 - How do you stop concurrent updates overwriting each other (@Version vs SELECT FOR UPDATE, where to retry)? (J7) — 12-16
+- Composite index (a,b): does column order matter; equality before range? (J7) — 12-17
+- Retried payment POST charges twice: how to prevent? (Idempotency-Key + unique constraint, same transaction) (J7) — 12-17
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
@@ -65,6 +67,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: search box shows results for "rea" after typing "react"; why with correct deps, abort vs ignore fix with costs, does debounce alone fix it? (R3) — 12-17 — awaiting grade
 - Initial bundle is 2 MB and first load is slow; what do you do (React.lazy, Suspense, route splitting, chunk failure)? (R4) — 12-18
 - Why use TanStack Query instead of fetching in useEffect and storing in Redux (query keys, staleTime, invalidation)? (R4) — 12-16
+- Why can't hooks be called conditionally? Custom hooks share logic, not state (R3) — 12-09
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
@@ -108,7 +111,6 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Running totals with duplicate dates: RANGE vs ROWS (B1) — 11-09
 - LAG/LEAD: gaps between orders, first-row value, month-over-month growth (B1) — 11-09
 - How do you investigate a slow query (indexes, EXPLAIN)? (B1) — 11-11
-- Composite index (a,b): does column order matter; equality before range? (J7) — 12-17
 - Drill: LOWER(email) filter slow on indexed 50M rows; why, 2 fixes with costs? (B1) — 11-12 — awaiting grade
 - Dedupe keeping the latest row per key (tied timestamps); why not DISTINCT? (B1) — 11-12
 - Longest login streak (gaps and islands) (B1) — 11-16
@@ -118,6 +120,3 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - SCD Type 1 vs 2 (B2) — 11-17
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
-- Why can't hooks be called conditionally? Custom hooks share logic, not state (R3) — 12-09
-
-- Retried payment POST charges twice: how to prevent? (Idempotency-Key + unique constraint, same transaction) — taught 12-17
