@@ -62,6 +62,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why not just use Context instead of Redux/Zustand (selectors, re-renders)? (R4) — 12-11
 - Drill: EditForm does useState(user.name), switching user keeps the old name; why, 2 fixes with costs? (R3) — 12-14 — awaiting grade
 - Drill: search box shows results for "rea" after typing "react"; why with correct deps, abort vs ignore fix with costs, does debounce alone fix it? (R3) — 12-17 — awaiting grade
+- Initial bundle is 2 MB and first load is slow; what do you do (React.lazy, Suspense, route splitting, chunk failure)? (R4) — 12-18
 - Why use TanStack Query instead of fetching in useEffect and storing in Redux (query keys, staleTime, invalidation)? (R4) — 12-16
 
 ## AI
