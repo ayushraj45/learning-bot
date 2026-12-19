@@ -33,7 +33,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 ## Pointer
 - Next NeetCode problem: Sliding window #3 (Longest Repeating Character Replacement)
 - Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task
-- Last React task kind: fix (notifications panel). Next Saturday: a build task
+- Last React task kind: build (modal + useLocalStorage). Next Saturday: a fix task
 
 ## Set so far (one line each: date, type, problem)
 - 2026-11-17 neetcode: 217 Contains Duplicate (Arrays and hashing)
@@ -59,6 +59,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-16 neetcode: 42 Trapping Rain Water (Two pointers, Java)
 - 2026-12-17 neetcode: 121 Best Time to Buy and Sell Stock (Sliding window, Java)
 - 2026-12-18 neetcode: 3 Longest Substring Without Repeating Characters (Sliding window, Java)
+- 2026-12-19 react: build accessible Modal (portal, focus trap/return, Escape, scroll lock) + useLocalStorage hook
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
