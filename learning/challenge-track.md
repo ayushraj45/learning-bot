@@ -32,7 +32,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
 - Next NeetCode problem: Sliding window #3 (Longest Repeating Character Replacement)
-- Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task
+- Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task (set 2026-12-20: library loan API, build). Next Sunday after that: a debug task
 - Last React task kind: build (modal + useLocalStorage). Next Saturday: a fix task
 
 ## Set so far (one line each: date, type, problem)
@@ -60,6 +60,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-17 neetcode: 121 Best Time to Buy and Sell Stock (Sliding window, Java)
 - 2026-12-18 neetcode: 3 Longest Substring Without Repeating Characters (Sliding window, Java)
 - 2026-12-19 react: build accessible Modal (portal, focus trap/return, Escape, scroll lock) + useLocalStorage hook
+- 2026-12-20 practical: build Spring Boot library book-loan API (validation, @RestControllerAdvice, @Version locking on last copy, @Transactional borrow/return, N+1 avoidance, 4 tests)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
