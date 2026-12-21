@@ -43,6 +43,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How do you stop concurrent updates overwriting each other (@Version vs SELECT FOR UPDATE, where to retry)? (J7) — 12-16
 - Composite index (a,b): does column order matter; equality before range? (J7) — 12-17
 - Retried payment POST charges twice: how to prevent? (Idempotency-Key + unique constraint, same transaction) (J7) — 12-17
+- Connection timeouts under load but DB CPU is low; why (pool exhaustion, remote call inside @Transactional)? (J7) — 12-21
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18

@@ -2,7 +2,7 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); next connection pooling (HikariCP) or pagination, then exceptions/generics.
+- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); next pagination (offset vs keyset), then exceptions/generics, J5.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); next R4 forms (controlled vs uncontrolled, validation).
 - ai: streaming LLM to React via SSE done (12-17); next A10 Python asyncio/generators (only where it differs from JS).
 
@@ -31,6 +31,7 @@ Levels: new | seen | solid | mastered
 - J7: optimistic (@Version, retry or 409) vs pessimistic (FOR UPDATE) locking — seen (12-16)
 - J7: composite indexes (leftmost prefix, equality before range/sort, write cost) — seen (12-17)
 - J7: REST idempotency (safe retries, Idempotency-Key, unique constraint, same transaction) — seen (12-17)
+- J7: connection pooling (HikariCP, exhaustion from remote calls inside transactions, sizing) — seen (12-21)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen
