@@ -71,6 +71,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why use TanStack Query instead of fetching in useEffect and storing in Redux (query keys, staleTime, invalidation)? (R4) — 12-16
 - 50-field form lags on typing; controlled vs uncontrolled inputs and trade-offs? (R4) — 12-21
 - Why can't hooks be called conditionally? Custom hooks share logic, not state (R3) — 12-09
+- Drill: status filter changes but queryKey is just ['orders'], list stays old; root cause, fix, switching back, cost? (R4) — 12-21 — awaiting grade
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
