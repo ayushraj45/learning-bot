@@ -101,6 +101,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Would you fine-tune or use RAG for a bot over internal docs, and what does each cost? (A8) — 12-11
 - Your LLM bill is too high; how do you cut it without hurting quality (model routing, cascade)? (A8) — 12-14
 - Chatbot fails or truncates on long conversations; why, and how do you budget the context window? (A1) — 12-16
+- Does the model learn from users' chats? Parameters vs tokens vs context window (A1) — 12-21
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05

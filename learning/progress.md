@@ -4,7 +4,7 @@
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); next pagination (offset vs keyset), then exceptions/generics, J5.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); next R4 forms (controlled vs uncontrolled, validation).
-- ai: streaming LLM to React via SSE done (12-17); next A10 Python asyncio/generators (only where it differs from JS).
+- ai: streaming LLM to React via SSE done (12-17); parameters vs tokens vs context weak spot revisited (12-21); next A10 Python asyncio/generators (only where it differs from JS).
 
 ## Module levels
 Levels: new | seen | solid | mastered
@@ -42,6 +42,7 @@ Levels: new | seen | solid | mastered
 - R4: error boundaries (render-only, not handlers/async, placement, reset via key) — seen (12-17)
 - R4: code splitting (React.lazy + Suspense, default export, route-level, chunk failure + error boundary) — seen (12-18)
 - A1: tokens/context, sampling, prompting patterns, system prompts, hallucination — seen
+- A1: parameters vs tokens vs context window revisit (weights fixed at inference, chat memory is resent text) — seen (12-21)
 - A2-A4: structured output, tool calling, embeddings, vector DB/hybrid, RAG chunking/reranking/eval — seen
 - A5-A6: agents vs workflows, memory, multi-agent, MCP, harness/hooks — seen
 - A7: golden set evals, observability/tracing — seen
