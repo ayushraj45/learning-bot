@@ -47,6 +47,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - List API gets slower on deep pages; why, and offset vs keyset trade-offs? (J7) — 12-21
 - try-with-resources vs try/finally; what if body and close() both throw (suppressed)? (J1) — 12-22
 - Checked vs unchecked exceptions: which do you prefer, why, and what does Spring roll back on? (J1) — 12-22
+- Drill: finally { w.close() } throws and masks the body's exception; what does caller see, 2 fixes with costs, finally with return? (J1) — 12-22 — awaiting grade
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18

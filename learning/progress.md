@@ -67,6 +67,7 @@ Graded:
 Awaiting grade:
 - java: 11-18 mutable HashMap key; 11-24 ConcurrentHashMap counter race; 11-26 TreeSet score-only comparator; 11-30 singleton field leaks user data; 12-05 fetch join + Pageable paginates in memory; 12-09 checked exception commits (rollbackFor); 12-12 pool starvation (task waits on own pool, J4); 12-16 LazyInitializationException with open-in-view off (J6); 12-18 toMap duplicate key + parallel HashMap race (J3)
 - react: 11-23 mutated todo state; 11-25 overlapping uploads; 11-27 chat reconnects on theme change; 12-01 memo rows + stale useCallback; 12-03 object dependency fetch loop; 12-07 setInterval stale closure stuck at 1; 12-11 useCart state not shared; 12-14 edit form keeps previous user's name (useState from prop); 12-17 search box fetch race (stale results); 12-21 TanStack query key missing the status filter (R4)
+- java (cont.): 12-22 finally close() masks original exception (J1)
 - ai/data (older): 11-06 window vs GROUP BY; 11-09 refund agent injection; 11-12 LOWER(email) index; 11-16 grain/fan-out
 
 ## Pacing notes
