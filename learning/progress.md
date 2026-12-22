@@ -2,7 +2,7 @@
 
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
-- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); offset vs keyset pagination done (12-21); next exceptions/generics, then J5.
+- java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); offset vs keyset pagination done (12-21); try-with-resources done (12-22); next checked vs unchecked/custom exceptions, generics (PECS), then J5.
 - react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); controlled vs uncontrolled inputs done (12-21); next R4 performance (list virtualisation, profiling).
 - ai: streaming LLM to React via SSE done (12-17); parameters vs tokens vs context weak spot revisited (12-21); next A10 Python asyncio/generators (only where it differs from JS).
 
@@ -55,6 +55,7 @@ Levels: new | seen | solid | mastered
 - A1: context budget revisit (reply tokens share the window, stop reason, trimming costs) — seen (12-16)
 - A9: streaming LLM answers via SSE to React (fetch reader, AbortController cancel, batch renders) — seen (12-17)
 - R4: controlled vs uncontrolled inputs (re-render cost, FormData, undefined-value warning) — seen (12-21)
+- J1: try-with-resources (reverse close, suppressed exceptions, finally overwrite trap) — seen (12-22)
 - B1-B3 (parked): SQL joins to window functions, indexes, dedupe, star schema, SCDs, ETL/ELT — seen
 
 ## Drills
