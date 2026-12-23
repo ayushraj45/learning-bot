@@ -77,6 +77,8 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why can't hooks be called conditionally? Custom hooks share logic, not state (R3) — 12-09
 - Drill: status filter changes but queryKey is just ['orders'], list stays old; root cause, fix, switching back, cost? (R4) — 12-21 — awaiting grade
 
+- Drill: root ErrorBoundary but fetch rejection and onClick throw never show fallback; why, how to surface each, boundary placement costs? (R4) — 12-23 — awaiting grade
+
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
 - What does temperature do; settings for extraction vs creative? (A1) — 11-05
