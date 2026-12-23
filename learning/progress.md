@@ -3,7 +3,7 @@
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); offset vs keyset pagination done (12-21); try-with-resources done (12-22); checked vs unchecked done (12-22); next generics (PECS), then J5.
-- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); controlled vs uncontrolled inputs done (12-21); next R4 performance (list virtualisation, profiling).
+- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); controlled vs uncontrolled inputs done (12-21); list virtualisation done (12-23); next R4 profiling (React Profiler, why-did-render), then R5.
 - ai: streaming LLM to React via SSE done (12-17); parameters vs tokens vs context weak spot revisited (12-21); asyncio lazy coroutines/gather/blocking done (12-23); next A10 generators/decorators/pydantic (only where it differs from JS).
 
 ## Module levels
@@ -57,6 +57,7 @@ Levels: new | seen | solid | mastered
 - R4: controlled vs uncontrolled inputs (re-render cost, FormData, undefined-value warning) — seen (12-21)
 - J1: try-with-resources (reverse close, suppressed exceptions, finally overwrite trap) — seen (12-22)
 - J1: checked vs unchecked (recoverable vs bug, wrap with cause, lambdas, Spring rollback default) — seen (12-22)
+- R4: list virtualisation (cost is mounted DOM nodes, windowing, lost row state, find-in-page, when to skip) — seen (12-23)
 - A10: asyncio (coroutine lazy until awaited, gather = Promise.all, blocking call freezes loop, to_thread) — seen (12-23)
 - B1-B3 (parked): SQL joins to window functions, indexes, dedupe, star schema, SCDs, ETL/ELT — seen
 
