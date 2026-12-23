@@ -128,3 +128,5 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - SCD Type 1 vs 2 (B2) — 11-17
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
+
+- ai: why does an async endpoint stall under load / call an LLM 10x in parallel? (asyncio gather, blocking call) - taught 12-23
