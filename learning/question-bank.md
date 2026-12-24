@@ -132,6 +132,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
 
+- Drill: raw List adds Integer to List<String>; size prints 1, get(0) throws CCE; why allowed (erasure), why arrays differ, costs? (J1) — 12-24 — awaiting grade
 - ai: why does an async endpoint stall under load / call an LLM 10x in parallel? (asyncio gather, blocking call) - taught 12-23
 - java: why can't List<Integer> be passed as List<Number>; extends vs super (PECS) - taught 12-24
 - ai: how do you stream an LLM response from a Python API without buffering (generators, StreamingResponse) - taught 12-24
