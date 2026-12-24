@@ -133,3 +133,4 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
 
 - ai: why does an async endpoint stall under load / call an LLM 10x in parallel? (asyncio gather, blocking call) - taught 12-23
+- java: why can't List<Integer> be passed as List<Number>; extends vs super (PECS) - taught 12-24
