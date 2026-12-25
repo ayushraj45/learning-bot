@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Sliding window #5 (Minimum Window Substring)
+- Next NeetCode problem: Stack #1 (Valid Parentheses)
 - Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task (set 2026-12-20: library loan API, build). Next Sunday after that: a debug task
 - Last React task kind: build (modal + useLocalStorage). Next Saturday: a fix task
 
@@ -63,6 +63,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-20 practical: build Spring Boot library book-loan API (validation, @RestControllerAdvice, @Version locking on last copy, @Transactional borrow/return, N+1 avoidance, 4 tests)
 - 2026-12-21 neetcode: 424 Longest Repeating Character Replacement (Sliding window, Java)
 - 2026-12-23 neetcode: 567 Permutation in String (Sliding window, Java)
+- 2026-12-25 neetcode: 76 Minimum Window Substring (Sliding window, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
