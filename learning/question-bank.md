@@ -136,3 +136,4 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - ai: why does an async endpoint stall under load / call an LLM 10x in parallel? (asyncio gather, blocking call) - taught 12-23
 - java: why can't List<Integer> be passed as List<Number>; extends vs super (PECS) - taught 12-24
 - ai: how do you stream an LLM response from a Python API without buffering (generators, StreamingResponse) - taught 12-24
+- LLM returns malformed JSON, how do you handle it? (ai, A10 pydantic) — 2026-12-25 — taught
