@@ -103,6 +103,7 @@ Level to aim at: a mid-senior interviewer asks "why" and "what goes wrong", not 
 - Reorder using his reactions and drill grades.
 
 **Sprint order for the remaining items (set 2026-11-27, trimmed 2026-12-05; follow this over module numbering):**
-- Java: (1) J4 `synchronized`/`volatile`, `ExecutorService`/`CompletableFuture`, (2) J3 streams, (3) J7 isolation levels, optimistic locking, composite indexes, REST idempotency. Then exceptions/generics, J5, the rest of J1, J6 and J7.
-- React: (1) `useReducer`, (2) custom hooks and rules of hooks, (3) Context vs Redux/Zustand, TanStack Query. Then the rest of R4, R5, R6.
-- AI: A9 coding assistant design, then the rest of A8. A10 last.
+- Done through 12-25: J4, J3, J7 (isolation, locking, indexes, idempotency, pooling, pagination), J1 exceptions/generics, J5 heap/GC basics; React hooks, Context/stores, TanStack Query, error boundaries, lazy, inputs, virtualisation, profiling; AI A1-A9, A10 asyncio/generators/pydantic.
+- Java next: J5 G1 and OOM debugging, then rest of J1 (abstract vs interface, Optional, init order), J6 (Security/JWT, testing, AOP/caching), J7 (resilience, caching, design questions, patterns).
+- React next: R4 forms/routing/auth flow/RTL, then R5 web fundamentals, R6 design.
+- AI next: A10 decorators and GIL, then revisit weak spots.

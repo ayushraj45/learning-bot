@@ -48,6 +48,10 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - try-with-resources vs try/finally; what if body and close() both throw (suppressed)? (J1) — 12-22
 - Checked vs unchecked exceptions: which do you prefer, why, and what does Spring roll back on? (J1) — 12-22
 - Drill: finally { w.close() } throws and masks the body's exception; what does caller see, 2 fixes with costs, finally with return? (J1) — 12-22 — awaiting grade
+- Why can't List<Integer> go to List<Number>; extends vs super (PECS)? (J1) — 12-24
+- Drill: raw List adds Integer to List<String>; size 1, get(0) throws CCE; why allowed (erasure), why arrays differ, costs? (J1) — 12-24 — awaiting grade
+- Java has GC, how can it still leak memory (static cache, GC roots)? (J5) — 12-25
+- Drill: REQUIRES_NEW audit() called via this. inside @Transactional pay(); no audit row; why, 2 fixes with costs, private method? (J6) — 12-25 — awaiting grade
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
@@ -78,6 +82,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: status filter changes but queryKey is just ['orders'], list stays old; root cause, fix, switching back, cost? (R4) — 12-21 — awaiting grade
 
 - Drill: root ErrorBoundary but fetch rejection and onClick throw never show fallback; why, how to surface each, boundary placement costs? (R4) — 12-23 — awaiting grade
+- A page feels slow, how do you find out why (Profiler, why did this render, prod build)? (R4) — 12-25
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
@@ -111,6 +116,9 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Your LLM bill is too high; how do you cut it without hurting quality (model routing, cascade)? (A8) — 12-14
 - Chatbot fails or truncates on long conversations; why, and how do you budget the context window? (A1) — 12-16
 - Does the model learn from users' chats? Parameters vs tokens vs context window (A1) — 12-21
+- Why does an async Python endpoint stall under load / how do you call an LLM 10x in parallel (asyncio gather, blocking call)? (A10) — 12-23
+- How do you stream an LLM response from a Python API without buffering (generators, StreamingResponse)? (A10) — 12-24
+- LLM returns malformed JSON, how do you handle it (pydantic, capped retry)? (A10) — 12-25
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05
@@ -131,13 +139,3 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - SCD Type 1 vs 2 (B2) — 11-17
 - Normalised vs denormalised: when each? (B2) — 11-17
 - ETL vs ELT; how do you make a pipeline safe to retry? (B3) — 11-18
-
-- Drill: raw List adds Integer to List<String>; size prints 1, get(0) throws CCE; why allowed (erasure), why arrays differ, costs? (J1) — 12-24 — awaiting grade
-- ai: why does an async endpoint stall under load / call an LLM 10x in parallel? (asyncio gather, blocking call) - taught 12-23
-- java: why can't List<Integer> be passed as List<Number>; extends vs super (PECS) - taught 12-24
-- ai: how do you stream an LLM response from a Python API without buffering (generators, StreamingResponse) - taught 12-24
-- LLM returns malformed JSON, how do you handle it? (ai, A10 pydantic) — 2026-12-25 — taught
-
-- 12-25 java: "Java has GC, how can it still leak memory?" (static cache, GC roots)
-- Drill: REQUIRES_NEW audit() called via this. inside @Transactional pay(); no audit row after failure; why, 2 fixes with costs, private method? (J6) — 12-25 — awaiting grade
-- 12-25 react: "A page feels slow, how do you find out why?" (Profiler, why did this render, prod build)

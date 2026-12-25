@@ -8,8 +8,8 @@
 
 ## Module levels
 Levels: new | seen | solid | mastered
-- Java seen: J1 (part), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). J3 (stream laziness, groupingBy, parallel streams). J7 (isolation levels, locking, pagination). J5 (heap/stack, GC basics)
-- React seen: R2, R3 (up to useContext). R4 (Context vs stores, TanStack Query). New: R1, R5, R6
+- Java seen: J1 (equals/strings/immutability, exceptions, generics), J2, J6 (core, transactions, JPA N+1, REST, auto-config). J4 (volatile/synchronized, locks, thread pools, CompletableFuture). J3 (stream laziness, groupingBy, parallel streams). J7 (isolation levels, locking, indexes, idempotency, pooling, pagination). J5 (heap/stack, GC roots, leaks)
+- React seen: R2, R3 (hooks incl. useContext, custom hooks). R4 (Context vs stores, TanStack Query, error boundaries, lazy, inputs, virtualisation, profiling). New: R1, R5, R6
 - AI seen: A1-A7, A8 (injection, prompt caching, fine-tuning vs RAG, routing), A9 (support bot, doc-QA). A10 (asyncio)
 - Data (parked): B1-B3 seen, B4-B9 new
 
@@ -85,4 +85,6 @@ Awaiting grade:
 - 12-05 weekly: sprint order unchanged; curriculum.md now lists only the remaining items.
 - 12-12 weekly: 👍 on ReentrantLock (12-09): locks can go deeper (ReadWriteLock/StampedLock) only if time allows; J4 stays `seen` since no drill grade. No questions or grades this week (W50); sprint order unchanged. Drills are piling up ungraded, so keep them short.
 - 12-18 weekly (W51): no questions, grades or reactions logged; nothing marked solid, sprint order unchanged. Still missing J1 exceptions/generics and J5 JVM: do them after pooling/pagination since they are core-Java interview staples. Drills stay short.
+- 12-25 note: interview date (about 12-02) has passed with no newer date logged; keep the sprint going at the same pace.
+- 12-25 weekly (W52): no questions, grades or reactions logged; nothing solid, sprint order unchanged. J1 exceptions/generics and first J5 lesson now done. Remaining Java priority: J5 G1/OOM, then J6 Spring Security/testing, J7 resilience/caching/design; React R4 forms/routing/RTL then R5 (CORS, XSS, storage), R6. AI: finish A10 (decorators, GIL) and stop there; Python is outside the interview.
 - 12-05 weekly: Java drills lean to J6 (only the singleton drill so far covers Spring): transactions, N+1, REST, auto-config.
