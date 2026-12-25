@@ -139,4 +139,5 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - LLM returns malformed JSON, how do you handle it? (ai, A10 pydantic) — 2026-12-25 — taught
 
 - 12-25 java: "Java has GC, how can it still leak memory?" (static cache, GC roots)
+- Drill: REQUIRES_NEW audit() called via this. inside @Transactional pay(); no audit row after failure; why, 2 fixes with costs, private method? (J6) — 12-25 — awaiting grade
 - 12-25 react: "A page feels slow, how do you find out why?" (Profiler, why did this render, prod build)
