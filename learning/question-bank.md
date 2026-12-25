@@ -137,3 +137,5 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - java: why can't List<Integer> be passed as List<Number>; extends vs super (PECS) - taught 12-24
 - ai: how do you stream an LLM response from a Python API without buffering (generators, StreamingResponse) - taught 12-24
 - LLM returns malformed JSON, how do you handle it? (ai, A10 pydantic) — 2026-12-25 — taught
+
+- 12-25 java: "Java has GC, how can it still leak memory?" (static cache, GC roots)
