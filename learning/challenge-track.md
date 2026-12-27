@@ -32,7 +32,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
 - Next NeetCode problem: Stack #1 (Valid Parentheses)
-- Last practical kind set: debug (order service: N+1, @Transactional self-invocation, validation, request scope). Next Sunday: a build task (set 2026-12-20: library loan API, build). Next Sunday after that: a debug task
+- Last practical kind set: debug (set 2026-12-27: ticket-booking service). Next Sunday: a build task
 - Last React task kind: fix (set 2026-12-26: autocomplete + cart badge). Next Saturday: a build task
 
 ## Set so far (one line each: date, type, problem)
@@ -65,6 +65,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-23 neetcode: 567 Permutation in String (Sliding window, Java)
 - 2026-12-25 neetcode: 76 Minimum Window Substring (Sliding window, Java)
 - 2026-12-26 react: fix buggy product autocomplete + cart badge (fetch race/abort, effect-derived open state, stale closure count, ref-as-state, index/missing keys, listener cleanup, React.memo with unstable props)
+- 2026-12-27 practical: debug Spring ticket-booking service (checked-exception rollback, @Transactional on private method, last-seat race/locking, LazyInitializationException with open-in-view off, stateful singleton field, @Async without @EnableAsync/self-invocation)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
