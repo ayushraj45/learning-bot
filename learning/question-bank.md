@@ -119,6 +119,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Why does an async Python endpoint stall under load / how do you call an LLM 10x in parallel (asyncio gather, blocking call)? (A10) — 12-23
 - How do you stream an LLM response from a Python API without buffering (generators, StreamingResponse)? (A10) — 12-24
 - LLM returns malformed JSON, how do you handle it (pydantic, capped retry)? (A10) — 12-25
+- Write a retry decorator with backoff for LLM calls; why functools.wraps? (A10) — 12-28
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05
