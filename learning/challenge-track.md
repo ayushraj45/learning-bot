@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Stack #2 (Min Stack)
+- Next NeetCode problem: Stack #3 (Evaluate Reverse Polish Notation)
 - Last practical kind set: debug (set 2026-12-27: ticket-booking service). Next Sunday: a build task
 - Last React task kind: fix (set 2026-12-26: autocomplete + cart badge). Next Saturday: a build task
 
@@ -68,6 +68,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-27 practical: debug Spring ticket-booking service (checked-exception rollback, @Transactional on private method, last-seat race/locking, LazyInitializationException with open-in-view off, stateful singleton field, @Async without @EnableAsync/self-invocation)
 
 - 2026-12-28 neetcode: 20 Valid Parentheses (Stack, Java)
+- 2026-12-29 neetcode: 155 Min Stack (Stack, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
