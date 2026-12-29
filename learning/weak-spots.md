@@ -7,3 +7,4 @@ Concepts to revisit. Format: `- <concept> (track) — <date added> — <why>`
 - context window budget: reply tokens count toward the limit (ai) — 2026-11-06 — missed in context-overflow drill; re-taught 12-16, not re-tested
 - parameters vs tokens vs context window (ai) — 2026-11-05 — asked what "a billion parameters" means; re-taught 12-21 (chef analogy), not re-tested
 - embeddings are high-dimensional (hundreds+ dims), not 3-D; chunk size has no universal rule (ai) — 2026-11-18 — misstated both in RAG drill, not re-tested
+- Python decorator layers and functools.wraps (ai) — 2026-12-28 — asked for an easier explanation; answered in chat, not re-tested
