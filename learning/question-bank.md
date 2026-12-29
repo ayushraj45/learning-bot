@@ -53,6 +53,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Java has GC, how can it still leak memory (static cache, GC roots)? (J5) — 12-25
 - Service has random 2s freezes / OutOfMemoryError; how does G1 work and how do you debug (GC logs, heap dump)? (J5) — 12-28
 - Drill: REQUIRES_NEW audit() called via this. inside @Transactional pay(); no audit row; why, 2 fixes with costs, private method? (J6) — 12-25 — awaiting grade
+- Interfaces have default methods now, so why keep abstract classes; what if two defaults clash? (J1) — 12-29
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
