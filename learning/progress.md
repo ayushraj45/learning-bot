@@ -3,7 +3,7 @@
 ## Pointers
 - 2026-11-18 FOCUS: AVP backend/frontend interview (estimated about 12-02; no newer date logged): core Java, Spring, React hooks. Data engineering PARKED (parked/data-engineering.md). Daily: java x2, react x1, ai x1, evening drill (java or react). Sprint order is at the bottom of curriculum.md.
 - java: J3 collect/groupingBy done (12-14); parallel streams done (12-14), flatMap trimmed (same idea as JS); isolation levels done (12-16); optimistic vs pessimistic locking done (12-16); composite indexes done (12-17); REST idempotency done (12-17); connection pooling done (12-21); offset vs keyset pagination done (12-21); try-with-resources done (12-22); checked vs unchecked done (12-22); generics invariance/PECS/erasure done (12-24); JVM heap/stack/GC roots/leaks done (12-25); G1 regions/pause target/OOM heap dump done (12-28); abstract class vs interface done (12-29); Optional done (12-30); next J1 init order, then J6 Security/testing.
-- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); controlled vs uncontrolled inputs done (12-21); list virtualisation done (12-23); React Profiler done (12-25); SPA auth flow/token storage done (12-28); RTL basics done (12-29); next routing, then R5 (CORS, XSS detail).
+- react: custom hooks/rules of hooks done (12-09); Context vs Zustand/Redux done (12-11); TanStack Query done (12-16); error boundaries done (12-17); lazy/Suspense done (12-18); controlled vs uncontrolled inputs done (12-21); list virtualisation done (12-23); React Profiler done (12-25); SPA auth flow/token storage done (12-28); RTL basics done (12-29); client-side routing done (12-30); next R5 (CORS, XSS detail).
 - ai: streaming LLM to React via SSE done (12-17); parameters vs tokens vs context weak spot revisited (12-21); asyncio lazy coroutines/gather/blocking done (12-23); generators + LLM streaming done (12-24); pydantic validation of LLM output done (12-25); decorators + retry done (12-28); GIL done (12-29), A10 finished; embeddings/chunk size weak spot revisited (12-30); next revisit weak spots (context budget, parameters vs tokens, decorator layers).
 
 ## Module levels
@@ -34,6 +34,7 @@ Levels: new | seen | solid | mastered
 - J7: connection pooling (HikariCP, exhaustion from remote calls inside transactions, sizing) — seen (12-21)
 - J7: pagination (offset cost and duplicates, keyset with tie-breaker, Page vs Slice) — seen (12-21)
 - R2: re-render triggers, mutation, render vs commit, keys — seen
+- R4: client-side routing (History API, route params, refresh 404 and index.html fallback, Link vs anchor) — seen (12-30)
 - R3: useState snapshot/updater/stale closures; useEffect deps (revisited 12-02)/cleanup/fetch races — seen
 - R3: useRef; React.memo/useCallback/useMemo; useContext re-render cost — seen
 - R3: useReducer vs useState, pure reducer, stable dispatch — seen (12-07)

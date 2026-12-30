@@ -90,6 +90,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Where would you store the JWT in a React app and why (localStorage vs httpOnly cookie, CSRF, refresh flow)? (R4) — 12-28
 - Drill: 5 parallel 401s each call refresh with rotating refresh tokens, users logged out; why, single in-flight refresh promise fix + costs, refresh itself 401? (R4) — 12-28 — awaiting grade
 - How do you test a component that fetches data, and why not assert on state? (R4) — 12-29
+- Why does refreshing a deep link 404 after deploying a SPA, and how do you fix it without breaking API 404s? (R4) — 12-30
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
