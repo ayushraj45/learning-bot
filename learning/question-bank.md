@@ -127,6 +127,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - LLM returns malformed JSON, how do you handle it (pydantic, capped retry)? (A10) — 12-25
 - Write a retry decorator with backoff for LLM calls; why functools.wraps? (A10) — 12-28
 - Does multithreading speed up Python; what is the GIL, and do you still need locks? (A10) — 12-29
+- What chunk size would you use for RAG, and how big is an embedding? (A3/A4) — 12-30
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05
