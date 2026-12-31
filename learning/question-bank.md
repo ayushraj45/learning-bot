@@ -93,6 +93,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How do you test a component that fetches data, and why not assert on state? (R4) — 12-29
 - Why does refreshing a deep link 404 after deploying a SPA, and how do you fix it without breaking API 404s? (R4) — 12-30
 - Drill: virtualised table, note typed in a row vanishes after scrolling despite stable key; why, 2 fixes with costs? (R4) — 12-30 — awaiting grade
+- API works in Postman but the browser shows a CORS error; why, what is preflight, what changes with cookies? (R5) — 12-31
 
 ## AI
 - What's a token and why does it matter? (A1) — 11-04
