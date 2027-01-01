@@ -58,6 +58,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - orElse vs orElseGet; where should Optional not be used? (J1) — 12-30
 - Init order of static/instance/constructors; why can an overridden method called from a parent constructor NPE? (J1) — 12-31
 - Drill: findByEmail(...).orElse(repo.save(new User)) hits unique constraint for existing users; why, fix, concurrent first login + cost? (J1) — 12-31 — awaiting grade
+- How is a JWT request authenticated in Spring; why does @ControllerAdvice not catch the 401? (J6) — 01-01
 
 ## React
 - What causes a re-render, and why doesn't mutating state work? (R2) — 11-18
