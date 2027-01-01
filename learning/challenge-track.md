@@ -31,7 +31,7 @@ Started 2026-11-17. Earlier challenges were SQL (data engineering) and are not p
 Within a pattern, go in NeetCode's order (easy problems first).
 
 ## Pointer
-- Next NeetCode problem: Stack #5 (Daily Temperatures)
+- Next NeetCode problem: Stack #6 (Car Fleet)
 - Last practical kind set: debug (set 2026-12-27: ticket-booking service). Next Sunday: a build task
 - Last React task kind: fix (set 2026-12-26: autocomplete + cart badge). Next Saturday: a build task
 
@@ -71,6 +71,7 @@ Within a pattern, go in NeetCode's order (easy problems first).
 - 2026-12-29 neetcode: 155 Min Stack (Stack, Java)
 - 2026-12-30 neetcode: 150 Evaluate Reverse Polish Notation (Stack, Java)
 - 2026-12-31 neetcode: 22 Generate Parentheses (Stack, Java)
+- 2027-01-01 neetcode: 739 Daily Temperatures (Stack, Java)
 
 ## Struggled with (set again as a Revisit 3+ days later, then remove)
 Add a problem here if the Q&A logs show Ayush struggled with it, or if he adds it himself.
