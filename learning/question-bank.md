@@ -33,14 +33,10 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - What does a stream with map but no terminal operation print, and why (laziness, intermediate vs terminal)? (J3) — 12-11
 - Total order amount per customer with streams (groupingBy downstream vs toMap duplicate keys)? (J3) — 12-14
 - Would you use parallel streams in a web service; what goes wrong (common pool, shared mutable state)? (J3) — 12-14
-
 - Drill: fixed pool of 4, tasks submit subtasks to the same pool and call get(); freezes under load with idle CPU; why, 2 fixes with costs, why a bigger pool isn't a fix? (J4) — 12-12 — awaiting grade
 - Drill: toMap crashes on duplicate customer ids in prod; parallelStream + HashMap "fix" gives wrong totals; why, 2 correct ways with costs? (J3) — 12-18 — awaiting grade
-- Two concurrent withdrawals overdraw despite @Transactional; why (isolation levels, lost update), how to fix? (J7) — 12-16
-
-- Taught: what errors do error boundaries not catch, where to place them? (R4) — 12-17
+- Concurrent withdrawals/updates overwrite each other despite @Transactional; why (isolation, lost update), @Version vs SELECT FOR UPDATE, where to retry? (J7) — 12-16
 - Drill: open-in-view=false, returning an entity with lazy items throws LazyInitializationException; why, 2 fixes with costs, why not turn it back on? (J6) — 12-16 — awaiting grade
-- How do you stop concurrent updates overwriting each other (@Version vs SELECT FOR UPDATE, where to retry)? (J7) — 12-16
 - Composite index (a,b): does column order matter; equality before range? (J7) — 12-17
 - Retried payment POST charges twice: how to prevent? (Idempotency-Key + unique constraint, same transaction) (J7) — 12-17
 - Connection timeouts under load but DB CPU is low; why (pool exhaustion, remote call inside @Transactional)? (J7) — 12-21
@@ -75,10 +71,10 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Drill: memoised rows with useCallback([]) lose selections and inline style re-renders all; why, fix, trade-offs? (R3) — 12-01 — awaiting grade
 - How do you decide what goes in a useEffect dependency array, and can you leave something out? (R3) — 12-02
 - Drill: effect depends on an object built during render and fetches forever; why, what does switching to [] break, proper fix + cost? (R3) — 12-03 — awaiting grade
-- App got slow after putting state in Context; why do consumers re-render and how do you fix it? (R3) — 12-04
+- App got slow after putting state in Context; why do consumers re-render, how do you fix it, and why Redux/Zustand instead (selectors)? (R3/R4) — 12-04, 12-11
 - Drill: setInterval(() => setCount(count + 1)) in a [] effect sticks at 1; why, 2 fixes with costs? (R3) — 12-07 — awaiting grade
 - Drill: Header and ProductPage both call useCart() (useState inside), badge stays 0; why, fix, cost when cart changes often? (R3) — 12-11 — awaiting grade
-- Why not just use Context instead of Redux/Zustand (selectors, re-renders)? (R4) — 12-11
+- What errors do error boundaries not catch, and where do you place them? (R4) — 12-17
 - Drill: EditForm does useState(user.name), switching user keeps the old name; why, 2 fixes with costs? (R3) — 12-14 — awaiting grade
 - Drill: search box shows results for "rea" after typing "react"; why with correct deps, abort vs ignore fix with costs, does debounce alone fix it? (R3) — 12-17 — awaiting grade
 - Initial bundle is 2 MB and first load is slow; what do you do (React.lazy, Suspense, route splitting, chunk failure)? (R4) — 12-18
@@ -129,7 +125,7 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - How would you cut LLM cost and latency (prompt caching, why did the cache miss)? (A8) — 12-10
 - Would you fine-tune or use RAG for a bot over internal docs, and what does each cost? (A8) — 12-11
 - Your LLM bill is too high; how do you cut it without hurting quality (model routing, cascade)? (A8) — 12-14
-- Chatbot fails or truncates on long conversations; why, and how do you budget the context window? (A1) — 12-16
+- Answers truncate or calls fail on long chats or higher RAG top-k; why, and how do you budget the context window (trade-offs)? (A1/A4) — 12-16, 12-31
 - Does the model learn from users' chats? Parameters vs tokens vs context window (A1) — 12-21
 - Why does an async Python endpoint stall under load / how do you call an LLM 10x in parallel (asyncio gather, blocking call)? (A10) — 12-23
 - How do you stream an LLM response from a Python API without buffering (generators, StreamingResponse)? (A10) — 12-24
@@ -137,7 +133,6 @@ Interview questions already asked or taught, so none repeat. Format: `- <questio
 - Write a retry decorator with backoff for LLM calls; why functools.wraps? (A10) — 12-28
 - Does multithreading speed up Python; what is the GIL, and do you still need locks? (A10) — 12-29
 - What chunk size would you use for RAG, and how big is an embedding? (A3/A4) — 12-30
-- You raised top-k and answers got truncated; why, and how do you budget the window (trade-offs)? (A1/A4) — 12-31
 
 ## Data (parked)
 - Why did my LEFT JOIN drop rows / how do you find customers with no orders? (B1) — 11-05

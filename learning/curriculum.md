@@ -102,8 +102,8 @@ Level to aim at: a mid-senior interviewer asks "why" and "what goes wrong", not 
 - Weak spots from `weak-spots.md` are revisited before moving on.
 - Reorder using his reactions and drill grades.
 
-**Sprint order for the remaining items (set 2026-11-27, trimmed 2026-12-05; follow this over module numbering):**
-- Done through 12-25: J4, J3, J7 (isolation, locking, indexes, idempotency, pooling, pagination), J1 exceptions/generics, J5 heap/GC basics; React hooks, Context/stores, TanStack Query, error boundaries, lazy, inputs, virtualisation, profiling; AI A1-A9, A10 asyncio/generators/pydantic.
-- Java next: J5 G1 and OOM debugging, then rest of J1 (abstract vs interface, Optional, init order), J6 (Security/JWT, testing, AOP/caching), J7 (resilience, caching, design questions, patterns).
-- React next: R4 forms/routing/auth flow/RTL, then R5 web fundamentals, R6 design.
-- AI next: A10 decorators and GIL, then revisit weak spots.
+**Sprint order for the remaining items (reset 2027-01-02; follow this over module numbering):**
+- Done through 01-01: J1 (main items), J2, J3, J4, J5 heap/G1/OOM, J6 (core, transactions, JPA, REST, auto-config, Security), J7 databases and API items; R2, R3 core hooks, R4, R5 CORS/XSS; AI A1-A10.
+- Java next: J6 testing and AOP/caching, J7 (resilience, Redis caching, design questions, patterns), then J4 (virtual threads, ThreadLocal, producer-consumer), J1 leftovers (pass by value, Comparable/Comparator, Java 17/21 features), J6 config/profiles, J7 messaging/microservices, J5 class loading/JIT.
+- React next: R5 CSRF, R6 design, R3 leftovers (useLayoutEffect, useTransition/useDeferredValue, React 18/19), R1 TypeScript typing only, then forms validation, accessibility, browser rendering/Web Vitals.
+- AI next: revisit weak spots (parameters vs tokens, context budget, embeddings/chunk size, decorators), then calling an LLM from Spring Boot (timeouts, retries, streaming).
